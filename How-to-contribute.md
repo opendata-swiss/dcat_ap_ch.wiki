@@ -5,11 +5,8 @@ Anyone who has an interest in the DCAT-AP-CH.
 
 ## If you want to make a change request:
 
-* To raise an issue, please use one of the predefined templates
-
-## if you have question
-
-* If you have a question regarding the usage of the standard, please use the discussion forum instead of the issues.
+* If you want to **propose a change request**, please **raise an issue** and use one of the predefined templates for this.
+* If you have a **question** regarding the usage of the standard, please use the **discussions** instead of the issues.
 
 
 
