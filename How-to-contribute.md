@@ -1,8 +1,7 @@
-# Who?
-
+## Who can contribute
 Anyone who has an interest in the DCAT-AP-CH.
 
-# How?
+## How can I contribute?
 
 ## If you want to make a change request:
 
