@@ -1,1 +1,0 @@
-Welcome to the DAT-AP-CH repo: This repo collects all artefacts that belong to the Swiss DCAT Application Profile DCAT-AP-CH that is currently operational at opendata.swiss 
