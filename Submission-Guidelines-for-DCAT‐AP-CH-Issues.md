@@ -8,5 +8,6 @@ Give the issue a short but meaningful title, e.g. the class or property to which
 * Portal, service or software product presented or affected
 * clear and concise description of the problem or requirement
 * Proposed solution, if available
+* Link to the class/property or section, screenshot (if helpful)
 
 This information helps the operational team from the eCH Working Group Open Government Data to categorise the problem as a bug fix, minor semantic problem or major semantic problem.
